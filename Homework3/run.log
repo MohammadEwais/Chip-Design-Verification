@@ -1,0 +1,326 @@
+Command: /home/st64/Homework3/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  Apr 19 20:52 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (adder_tb), layer (0).
+*Verdi* : End of traversing.
+
+
+
+Start
+ Test# | input1 |  input2 | Expected | Actual | Result
+Test 1:
+    In1=81    In2=205    Expected=286    Actual=286    Result=PASS
+---------------------------------
+Test 2:
+    In1=14    In2=219    Expected=233    Actual=233    Result=PASS
+---------------------------------
+Test 3:
+    In1=113    In2=99    Expected=212    Actual=212    Result=PASS
+---------------------------------
+Test 4:
+    In1=233    In2=152    Expected=385    Actual=385    Result=PASS
+---------------------------------
+Test 5:
+    In1=3    In2=164    Expected=167    Actual=167    Result=PASS
+---------------------------------
+Test 6:
+    In1=167    In2=69    Expected=236    Actual=236    Result=PASS
+---------------------------------
+Test 7:
+    In1=0    In2=79    Expected=79    Actual=79    Result=PASS
+---------------------------------
+Test 8:
+    In1=62    In2=231    Expected=293    Actual=293    Result=PASS
+---------------------------------
+Test 9:
+    In1=216    In2=49    Expected=265    Actual=265    Result=PASS
+---------------------------------
+Test 10:
+    In1=139    In2=7    Expected=146    Actual=146    Result=PASS
+---------------------------------
+Test 11:
+    In1=161    In2=21    Expected=182    Actual=182    Result=PASS
+---------------------------------
+Test 12:
+    In1=230    In2=128    Expected=358    Actual=358    Result=PASS
+---------------------------------
+Test 13:
+    In1=1    In2=114    Expected=115    Actual=115    Result=PASS
+---------------------------------
+Test 14:
+    In1=200    In2=220    Expected=420    Actual=420    Result=PASS
+---------------------------------
+Test 15:
+    In1=215    In2=169    Expected=384    Actual=384    Result=PASS
+---------------------------------
+Test 16:
+    In1=204    In2=124    Expected=328    Actual=328    Result=PASS
+---------------------------------
+Test 17:
+    In1=232    In2=103    Expected=335    Actual=335    Result=PASS
+---------------------------------
+Test 18:
+    In1=135    In2=223    Expected=358    Actual=358    Result=PASS
+---------------------------------
+Test 19:
+    In1=99    In2=210    Expected=309    Actual=309    Result=PASS
+---------------------------------
+Test 20:
+    In1=167    In2=65    Expected=232    Actual=232    Result=PASS
+---------------------------------
+Test 21:
+    In1=153    In2=184    Expected=337    Actual=337    Result=PASS
+---------------------------------
+Test 22:
+    In1=133    In2=33    Expected=166    Actual=166    Result=PASS
+---------------------------------
+Test 23:
+    In1=228    In2=103    Expected=331    Actual=331    Result=PASS
+---------------------------------
+Test 24:
+    In1=10    In2=73    Expected=83    Actual=83    Result=PASS
+---------------------------------
+Test 25:
+    In1=178    In2=204    Expected=382    Actual=382    Result=PASS
+---------------------------------
+Test 26:
+    In1=36    In2=158    Expected=194    Actual=194    Result=PASS
+---------------------------------
+Test 27:
+    In1=13    In2=250    Expected=263    Actual=263    Result=PASS
+---------------------------------
+Test 28:
+    In1=210    In2=219    Expected=429    Actual=429    Result=PASS
+---------------------------------
+Test 29:
+    In1=76    In2=137    Expected=213    Actual=213    Result=PASS
+---------------------------------
+Test 30:
+    In1=138    In2=215    Expected=353    Actual=353    Result=PASS
+---------------------------------
+Test 31:
+    In1=12    In2=247    Expected=259    Actual=259    Result=PASS
+---------------------------------
+Test 32:
+    In1=113    In2=91    Expected=204    Actual=204    Result=PASS
+---------------------------------
+Test 33:
+    In1=4    In2=216    Expected=220    Actual=220    Result=PASS
+---------------------------------
+Test 34:
+    In1=61    In2=128    Expected=189    Actual=189    Result=PASS
+---------------------------------
+Test 35:
+    In1=39    In2=212    Expected=251    Actual=251    Result=PASS
+---------------------------------
+Test 36:
+    In1=2    In2=90    Expected=92    Actual=92    Result=PASS
+---------------------------------
+Test 37:
+    In1=183    In2=198    Expected=381    Actual=381    Result=PASS
+---------------------------------
+Test 38:
+    In1=61    In2=238    Expected=299    Actual=299    Result=PASS
+---------------------------------
+Test 39:
+    In1=21    In2=205    Expected=226    Actual=226    Result=PASS
+---------------------------------
+Test 40:
+    In1=198    In2=6    Expected=204    Actual=204    Result=PASS
+---------------------------------
+Test 41:
+    In1=144    In2=117    Expected=261    Actual=261    Result=PASS
+---------------------------------
+Test 42:
+    In1=13    In2=105    Expected=118    Actual=118    Result=PASS
+---------------------------------
+Test 43:
+    In1=199    In2=231    Expected=430    Actual=430    Result=PASS
+---------------------------------
+Test 44:
+    In1=152    In2=138    Expected=290    Actual=290    Result=PASS
+---------------------------------
+Test 45:
+    In1=242    In2=202    Expected=444    Actual=444    Result=PASS
+---------------------------------
+Test 46:
+    In1=37    In2=73    Expected=110    Actual=110    Result=PASS
+---------------------------------
+Test 47:
+    In1=215    In2=168    Expected=383    Actual=383    Result=PASS
+---------------------------------
+Test 48:
+    In1=155    In2=101    Expected=256    Actual=256    Result=PASS
+---------------------------------
+Test 49:
+    In1=93    In2=148    Expected=241    Actual=241    Result=PASS
+---------------------------------
+Test 50:
+    In1=95    In2=106    Expected=201    Actual=201    Result=PASS
+---------------------------------
+Test 51:
+    In1=59    In2=212    Expected=271    Actual=271    Result=PASS
+---------------------------------
+Test 52:
+    In1=234    In2=83    Expected=317    Actual=317    Result=PASS
+---------------------------------
+Test 53:
+    In1=187    In2=220    Expected=407    Actual=407    Result=PASS
+---------------------------------
+Test 54:
+    In1=55    In2=161    Expected=216    Actual=216    Result=PASS
+---------------------------------
+Test 55:
+    In1=245    In2=22    Expected=267    Actual=267    Result=PASS
+---------------------------------
+Test 56:
+    In1=155    In2=180    Expected=335    Actual=335    Result=PASS
+---------------------------------
+Test 57:
+    In1=153    In2=10    Expected=163    Actual=163    Result=PASS
+---------------------------------
+Test 58:
+    In1=6    In2=204    Expected=210    Actual=210    Result=PASS
+---------------------------------
+Test 59:
+    In1=221    In2=11    Expected=232    Actual=232    Result=PASS
+---------------------------------
+Test 60:
+    In1=133    In2=138    Expected=271    Actual=271    Result=PASS
+---------------------------------
+Test 61:
+    In1=221    In2=212    Expected=433    Actual=433    Result=PASS
+---------------------------------
+Test 62:
+    In1=253    In2=147    Expected=400    Actual=400    Result=PASS
+---------------------------------
+Test 63:
+    In1=201    In2=3    Expected=204    Actual=204    Result=PASS
+---------------------------------
+Test 64:
+    In1=244    In2=170    Expected=414    Actual=414    Result=PASS
+---------------------------------
+Test 65:
+    In1=132    In2=114    Expected=246    Actual=246    Result=PASS
+---------------------------------
+Test 66:
+    In1=47    In2=148    Expected=195    Actual=195    Result=PASS
+---------------------------------
+Test 67:
+    In1=75    In2=89    Expected=164    Actual=164    Result=PASS
+---------------------------------
+Test 68:
+    In1=95    In2=168    Expected=263    Actual=263    Result=PASS
+---------------------------------
+Test 69:
+    In1=158    In2=76    Expected=234    Actual=234    Result=PASS
+---------------------------------
+Test 70:
+    In1=161    In2=26    Expected=187    Actual=187    Result=PASS
+---------------------------------
+Test 71:
+    In1=234    In2=233    Expected=467    Actual=467    Result=PASS
+---------------------------------
+Test 72:
+    In1=218    In2=162    Expected=380    Actual=380    Result=PASS
+---------------------------------
+Test 73:
+    In1=102    In2=17    Expected=119    Actual=119    Result=PASS
+---------------------------------
+Test 74:
+    In1=118    In2=0    Expected=118    Actual=118    Result=PASS
+---------------------------------
+Test 75:
+    In1=196    In2=106    Expected=302    Actual=302    Result=PASS
+---------------------------------
+Test 76:
+    In1=255    In2=212    Expected=467    Actual=467    Result=PASS
+---------------------------------
+Test 77:
+    In1=115    In2=1    Expected=116    Actual=116    Result=PASS
+---------------------------------
+Test 78:
+    In1=96    In2=138    Expected=234    Actual=234    Result=PASS
+---------------------------------
+Test 79:
+    In1=105    In2=38    Expected=143    Actual=143    Result=PASS
+---------------------------------
+Test 80:
+    In1=216    In2=68    Expected=284    Actual=284    Result=PASS
+---------------------------------
+Test 81:
+    In1=221    In2=232    Expected=453    Actual=453    Result=PASS
+---------------------------------
+Test 82:
+    In1=140    In2=190    Expected=330    Actual=330    Result=PASS
+---------------------------------
+Test 83:
+    In1=181    In2=64    Expected=245    Actual=245    Result=PASS
+---------------------------------
+Test 84:
+    In1=172    In2=95    Expected=267    Actual=267    Result=PASS
+---------------------------------
+Test 85:
+    In1=87    In2=57    Expected=144    Actual=144    Result=PASS
+---------------------------------
+Test 86:
+    In1=158    In2=249    Expected=407    Actual=407    Result=PASS
+---------------------------------
+Test 87:
+    In1=39    In2=87    Expected=126    Actual=126    Result=PASS
+---------------------------------
+Test 88:
+    In1=95    In2=245    Expected=340    Actual=340    Result=PASS
+---------------------------------
+Test 89:
+    In1=200    In2=242    Expected=442    Actual=442    Result=PASS
+---------------------------------
+Test 90:
+    In1=170    In2=81    Expected=251    Actual=251    Result=PASS
+---------------------------------
+Test 91:
+    In1=169    In2=78    Expected=247    Actual=247    Result=PASS
+---------------------------------
+Test 92:
+    In1=147    In2=23    Expected=170    Actual=170    Result=PASS
+---------------------------------
+Test 93:
+    In1=29    In2=21    Expected=50    Actual=50    Result=PASS
+---------------------------------
+Test 94:
+    In1=243    In2=31    Expected=274    Actual=274    Result=PASS
+---------------------------------
+Test 95:
+    In1=126    In2=144    Expected=270    Actual=270    Result=PASS
+---------------------------------
+Test 96:
+    In1=203    In2=94    Expected=297    Actual=297    Result=PASS
+---------------------------------
+Test 97:
+    In1=129    In2=25    Expected=154    Actual=154    Result=PASS
+---------------------------------
+Test 98:
+    In1=152    In2=45    Expected=197    Actual=197    Result=PASS
+---------------------------------
+Test 99:
+    In1=216    In2=73    Expected=289    Actual=289    Result=PASS
+---------------------------------
+Test 100:
+    In1=73    In2=143    Expected=216    Actual=216    Result=PASS
+---------------------------------
+ PASSED 
+
+
+
+$finish called from file "./verif/adder_tb.sv", line 139.
+$finish at simulation time              1056000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1056000 ps
+CPU Time:      0.360 seconds;       Data structure size:   0.0Mb
+Sun Apr 19 20:52:05 2026

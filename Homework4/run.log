@@ -1,0 +1,40 @@
+Command: /home/st64/ChipDesignVerification/Homework4/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  3 14:29 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+
+
+Start HW4 Memory Test
+
+ Test# | Address | Data_in | Expected | Actual | Result
+----------------------------------------------------------
+[TIME=1450000] DATA_OUT = 7d
+PASS | Time=1450000 | Address=a13c | Data_in=7d | Expected=7d | Actual=7d
+[TIME=1650000] DATA_OUT = 7d
+PASS | Time=1650000 | Address=a215 | Data_in=7d | Expected=7d | Actual=7d
+[TIME=1850000] DATA_OUT = 1f1
+PASS | Time=1850000 | Address=4a88 | Data_in=f1 | Expected=1f1 | Actual=1f1
+[TIME=2050000] DATA_OUT = f0
+PASS | Time=2050000 | Address=7ba2 | Data_in=f0 | Expected=f0 | Actual=f0
+[TIME=2250000] DATA_OUT = 101
+PASS | Time=2250000 | Address=8088 | Data_in=1 | Expected=101 | Actual=101
+[TIME=2450000] DATA_OUT = 143
+PASS | Time=2450000 | Address=5359 | Data_in=43 | Expected=143 | Actual=143
+----------------------------------------------------------
+[TIME=2450000] TOTAL ERRORS = 0
+
+PASSED
+
+$finish called from file "./verif/test.sv", line 123.
+$finish at simulation time              2550000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2550000 ps
+CPU Time:      0.370 seconds;       Data structure size:   0.0Mb
+Sun May  3 14:29:29 2026
